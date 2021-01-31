@@ -82,7 +82,6 @@
 * GetDimensionName(id)
 * GetDimensionByName(dimname) tip : use GetDimensionByName("base") to get the base dimension
 * DestroyDimension(id)
-* ResetObjectDimension(obj), ResetVehicleDimension(veh), ResetPickupDimension(pid), ResetNPCDimension(npc), ResetDoorDimension(door), ResetText3DDimension(text) : WARNING, YOU NEED TO CALL THIS BEFORE YOU DESTROY SOMETHING THAT WAS IN A DIMENSION
 * AddPlayerInDimension(ply, id), AddObjectInDimension(obj, id), AddVehicleInDimension(veh, id), AddPickupInDimension(pid, id), AddNPCInDimension(npc, id), AddDoorInDimension(door, id), AddText3DInDimension(text, id) : USE THESE FUNCTIONS INSTEAD OF THE DEFAULT ONES
 * GetDimensionPlayers(id), GetDimensionObjects(id), GetDimensionVehicles(id), GetDimensionPickups(id), GetDimensionNPCS(id), GetDimensionDoors(id), GetDimensionTexts3D(id)
 #### Events : 

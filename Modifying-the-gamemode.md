@@ -7,6 +7,8 @@
 * IsInARace
 * IsInDuel
 * InHeistPhase
+* IsTraining
+* InBunkerMission
 
 ### Global server variables :
 * PlayerData : do PlayerData[player] to get a player data.
@@ -73,6 +75,8 @@
 * Sell(ply, price)
 * FromBankToCash(ply, amount)
 * FromCashToBank(ply, amount)
+* ResetPlayerBody(ply)
+* OnlineSetClothes(ply, clothes) (clothes is the table stored in the DB, PlayerData[player].clothes)
 
 ### Dimensions (serverside)
 #### Functions : 
